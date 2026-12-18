@@ -1,0 +1,7 @@
+kitwork/
+output/
+*.tar.gz
+bundle.json
+check.json
+muse-usage.jsonl
+prompt.txt
